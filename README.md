@@ -15,7 +15,3 @@ Currently I'm working on improving my programming skills and building projects t
 • Languages: C, Python
 
 • Tools: VS Code, Git, GitHub
-
-**To reach me**
-
-• Email: workwitharyansaxena@gmail.com
